@@ -12,5 +12,4 @@ public class CalificionInteractiva {
                 System.out.println(":( Carita triste...");
             }
         }
-
 }
